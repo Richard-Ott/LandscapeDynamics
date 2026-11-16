@@ -1,4 +1,4 @@
-name: initiate
+name: fastscape-class
 channels:
   - conda-forge
 dependencies:
@@ -12,7 +12,7 @@ dependencies:
   - rioxarray
   - fastscapelib-f2py=2.8.4
   - ipyfastscape
-  - jupyterlab=3
+  - notebook
   - ipykernel
   - ipywidgets
   - matplotlib-base

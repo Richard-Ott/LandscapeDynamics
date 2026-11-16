@@ -3,9 +3,9 @@ Welcome to the Landscape Dynamics course taught at University of Amsterdam. In
 this course, you will work through interactive Python Jupyter Notebooks and
 Matlab Live scripts to learn how to perform a standard topographic analysis. 
 Most of the analysis is based on TopoToolbox. However, the first practical uses
-the Fastscape landscape evlution model.
+the Fastscape landscape evolution model.
 
-Follow the instructions in P_Fastscape/fastscape_setup_guide.html to install
+Follow the instructions in P_Fastscape/fastscape_setup_guide_v2.html to install
 Fastscape. Feel free to also check out the official Fastscape website:
 https://fastscape.org/
 

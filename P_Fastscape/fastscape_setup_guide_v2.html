@@ -50,24 +50,19 @@
     <header>
       <h1><span class="eyebrow">Fastscape Practical</span> Fastscape Landscape Evolution – Student Setup Guide</h1>
       <p class="lead">Follow these steps to install a reliable, class-wide environment for the Fastscape landscape evolution practical. Commands are provided for Windows, macOS, and Linux.</p>
-      <div class="card"><strong>What you’ll need</strong>
-        <ul>
-          <li>The course repository from GitHub: <a href="https://github.com/Richard-Ott/LandscapeDymamics">LandscapeDynamics Repository</a></li>
-          <li>This environment file: <span class="kb">initiate.yml</span> (located in the <span class="kb">P_Fastscape</span> folder of the repository)</li>
-        </ul>
-      </div>
+
     </header>
 
     <h2>Download the Course Repository</h2>
     <div class="card">
       <p><strong>Option A: ZIP download (simplest)</strong></p>
       <ol>
-        <li>Go to <a href="https://github.com/Richard-Ott/LandscapeDymamics">LandscapeDynamics GitHub repository</a>.</li>
+        <li>Go to <a href="https://github.com/Richard-Ott/LandscapeDynamics">Landscape Dynamics GitHub repository</a>.</li>
         <li>Click <em>Code ▸ Download ZIP</em>.</li>
-        <li>Unzip to a folder you can find again, e.g., <span class="kb">Documents\fastscape-practical</span> (Windows) or <span class="kb">Documents/fastscape-practical</span> (macOS).</li>
+        <li>Unzip the download somewhere easy to find, such as <span class="kb">Documents</span>. The extracted folder is named <span class="kb">LandscapeDynamics-main</span>; leave it as is.</li>
       </ol>
 
-      <p><strong>Reminder:</strong> after unzipping, you should have a folder named <span class="kb">LandscapeDymamics</span>.</p>
+      <p><strong>Reminder:</strong> the ZIP instructions below use the extracted folder name <span class="kb">LandscapeDynamics-main</span>. If you cloned the repository instead, its folder is <span class="kb">LandscapeDynamics</span>.</p>
 
       <hr style="border:0;border-top:1px solid var(--code-border);margin:1rem 0;opacity:.7">
 
@@ -77,8 +72,8 @@
         <li>Open <strong>Anaconda Prompt</strong> (Windows) or <strong>Terminal</strong> (macOS/Linux).</li>
         <li>Run:</li>
       </ol>
-      <pre><button class="copy" data-copy>Copy</button><code>git clone https://github.com/Richard-Ott/LandscapeDymamics.git
-cd LandscapeDymamics</code></pre>
+      <pre><button class="copy" data-copy>Copy</button><code>git clone https://github.com/Richard-Ott/LandscapeDynamics.git
+cd LandscapeDynamics</code></pre>
     </div>
 
     <h2>Step 1 — Install Miniforge or Miniconda (one-time)</h2>
@@ -122,7 +117,8 @@ cd LandscapeDymamics</code></pre>
     <h2>Step 2 — Locate the Environment File</h2>
     <div class="card">
       <p>Inside the repository you downloaded/cloned, find this file:</p>
-      <pre><code>LandscapeDymamics/P_Fastscape/initiate.yml</code></pre>
+      <pre><code>LandscapeDynamics-main/P_Fastscape/initiate.yml</code></pre>
+      <p class="note">If you cloned the repository, the path starts with <span class="kb">LandscapeDynamics</span> instead.</p>
       <p class="note warn"><strong>Important:</strong> In the next step, you must run commands from inside the <span class="kb">P_Fastscape</span> folder.</p>
     </div>
 
@@ -135,7 +131,8 @@ cd LandscapeDymamics</code></pre>
         <li><strong>Go to the P_Fastscape folder</strong></li>
 
         <p class="note"><strong>Method A (copy/paste):</strong> If you unzipped the repository into <span class="kb">Documents</span>, run:</p>
-        <pre><button class="copy" data-copy>Copy</button><code>cd %HOMEPATH%\Documents\LandscapeDymamics\P_Fastscape</code></pre>
+        <pre><button class="copy" data-copy>Copy</button><code>cd %USERPROFILE%\Documents\LandscapeDynamics-main\P_Fastscape</code></pre>
+        <p class="note">If you cloned the repository, use <code>cd %USERPROFILE%\Documents\LandscapeDynamics\P_Fastscape</code> instead.</p>
 
         <p class="note"><strong>Check you are in the right folder</strong> (you should see <span class="kb">initiate.yml</span>):</p>
         <pre><button class="copy" data-copy>Copy</button><code>dir</code></pre>
@@ -151,11 +148,11 @@ cd LandscapeDymamics</code></pre>
 
         <li><strong>Create the environment</strong> (name: <span class="kb">fastscape-class</span>)</li>
         <p>If you installed mamba:</p>
-        <pre><button class="copy" data-copy>Copy</button><code>mamba env create -f initiate.yml -n fastscape-class</code></pre>
+        <pre><button class="copy" data-copy>Copy</button><code>mamba env create -f initiate.yml</code></pre>
         <p>If you don’t have mamba:</p>
-        <pre><button class="copy" data-copy>Copy</button><code>conda env create -f initiate.yml -n fastscape-class</code></pre>
+        <pre><button class="copy" data-copy>Copy</button><code>conda env create -f initiate.yml</code></pre>
 
-        <li><strong>Activate it and launch Jupyter</strong></li>
+        <li><strong>Activate it and launch Jupyter Notebook</strong></li>
         <pre><button class="copy" data-copy>Copy</button><code>conda activate fastscape-class
 jupyter notebook</code></pre>
       </ol>
@@ -166,33 +163,34 @@ jupyter notebook</code></pre>
 
         <li><strong>Go to the P_Fastscape folder</strong></li>
         <p class="note">If you put the repository in <span class="kb">Documents</span>, run:</p>
-        <pre><button class="copy" data-copy>Copy</button><code>cd ~/Documents/LandscapeDymamics/P_Fastscape</code></pre>
+        <pre><button class="copy" data-copy>Copy</button><code>cd ~/Documents/LandscapeDynamics-main/P_Fastscape</code></pre>
+        <p class="note">If you cloned the repository, use <code>cd ~/Documents/LandscapeDynamics/P_Fastscape</code> instead.</p>
 
         <p class="note"><strong>Check you are in the right folder</strong> (you should see <span class="kb">initiate.yml</span>):</p>
         <pre><button class="copy" data-copy>Copy</button><code>ls</code></pre>
 
         <li><strong>Create the environment</strong> (name: <span class="kb">fastscape-class</span>)</li>
         <p>If you installed mamba:</p>
-        <pre><button class="copy" data-copy>Copy</button><code>mamba env create -f initiate.yml -n fastscape-class</code></pre>
+        <pre><button class="copy" data-copy>Copy</button><code>mamba env create -f initiate.yml</code></pre>
         <p>If you don’t have mamba:</p>
-        <pre><button class="copy" data-copy>Copy</button><code>conda env create -f initiate.yml -n fastscape-class</code></pre>
+        <pre><button class="copy" data-copy>Copy</button><code>conda env create -f initiate.yml</code></pre>
 
-        <li><strong>Activate and launch Jupyter</strong></li>
+        <li><strong>Activate and launch Jupyter Notebook</strong></li>
         <pre><button class="copy" data-copy>Copy</button><code>conda activate fastscape-class
 jupyter notebook</code></pre>
       </ol>
 
       <div class="note ok">
-        <strong>Tip:</strong> You can also start JupyterLab if included: <code>jupyter lab</code>.
+        <strong>Tip:</strong> Jupyter Notebook opens in your web browser. Use its file browser to open the practical notebook.
       </div>
     </div>
 
     <h2>Step 4 — Open the Practical Notebook</h2>
     <div class="card">
       <ol>
-        <li>In the Jupyter file browser, navigate into the folder you downloaded/cloned (e.g., <code>LandscapeDymamics/notebooks</code>).</li>
-        <li>Open the practical notebook (e.g., <code>01_fastscape_practical.ipynb</code>).</li>
-        <li>The import check will run automatically in the first lines of the notebook when you import all the modules.</li>
+        <li>In Jupyter Notebook’s file browser, open the <code>P_Fastscape</code> folder in the repository.</li>
+        <li>Open <code>P_Fastscape.ipynb</code> to work through the practical, or <code>P_Fastscape_key.ipynb</code> to view the solutions.</li>
+        <li>Run the notebook cells in order. The environment includes the Python packages used by the practical.</li>
       </ol>
     </div>
 
