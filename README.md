@@ -5,9 +5,11 @@ Matlab Live scripts to learn how to perform a standard topographic analysis.
 Most of the analysis is based on TopoToolbox. However, the first practical uses
 the Fastscape landscape evolution model.
 
-Follow the instructions in P_Fastscape/fastscape_setup_guide_v2.html to install
-Fastscape. Feel free to also check out the official Fastscape website:
-https://fastscape.org/
+To run the Fastscape practical check out the Canvas instructions. You have several 
+options to run the practical:
+1) Run it on Google Colab (see Canvas page for the practical files)
+2) Run the P_fastscape_Docker file in Docker (log in from Fastscape website)
+3) Follow the Python installation instructions in the installaion guide (not recommended for UvA students).
 
 TopoToolbox3 can be downloaded here: https://topotoolbox.github.io/
 and Wolfgang Schwanghart has created a helpful blog that can be accessed here
