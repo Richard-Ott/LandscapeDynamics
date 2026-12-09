@@ -19,6 +19,11 @@ For every practical you find 2 files. The one without 'key' in the file is the
 actual practical, where you need to fill in all the gaps yourself to make the code
 run. The other is the practical 'key' where you can look up the potential solution.
 
+Practical 5 has now 2 versions. One is the historic version that focuses on
+drainage reorganzation as a process. The other one focuses on
+using topographic analysis to look at the connectivity of habitats. At UvA,
+we'll focus on the habitat modelling. Other users may pick their poison ;)
+
 Please, report bugs to r.f.ott@uva.nl and feel free to explore my website
 https://richardott.weebly.com/
 
